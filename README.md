@@ -1,7 +1,7 @@
 # **Flower Species Classification Model**
 
 ## ABOUT THE PROJECT
-- This project is part of my learning jourey to build ML models using real world dataset.
+- This project is part of my learning journey to build ML models using real world dataset.
 - This is a machine learning project which uses classification algorithm to classify the flower species.
 - The code snippet is beginner friendly written step by step and simple to understand.
 - The dataset used for model training is taken from Kaggle dataset. This Dataset consist of three unique flower species `Iris-setosa`, `Iris-versicolor` and `
